@@ -1,0 +1,47 @@
+{
+  "/api/auth": {
+    "target": "http://localhost:5001",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/api/products": {
+    "target": "http://localhost:5002",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/api/cart": {
+    "target": "http://localhost:5003",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/api/orders": {
+    "target": "http://localhost:5004",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/api/reviews": {
+    "target": "http://localhost:5005",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/api/plans": {
+    "target": "http://localhost:5006",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/api/subscriptions": {
+    "target": "http://localhost:5006",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/api/subscribe": {
+    "target": "http://localhost:5006",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/api/users": {
+    "target": "http://localhost:5007",
+    "secure": false,
+    "changeOrigin": true
+  }
+}

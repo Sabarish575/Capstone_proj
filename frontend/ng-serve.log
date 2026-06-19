@@ -1,0 +1,195 @@
+[33m❯[39m Building...
+[32m✔[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                    [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                   [2m | [22m[36m281.68 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                     [2m | [22m  [36m9.45 kB[39m[2m | [22m
+[32mchunk-5C6Q6WOJ.js[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m5.34 kB[39m[2m | [22m
+[32mchunk-MYFHDBNX.js[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m2.87 kB[39m[2m | [22m
+[32mchunk-TZ5EUL7I.js[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m1.80 kB[39m[2m | [22m
+[32mchunk-V5F3TUBA.js[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m1.30 kB[39m[2m | [22m
+[32mchunk-IUTPULTQ.js[39m  [2m | [22m[2m-[22m                        [2m | [22m[36m521 bytes[39m[2m | [22m
+[32mchunk-PZ5AY32C.js[39m  [2m | [22m[2m-[22m                        [2m | [22m[36m234 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m            [2m | [22m[1m303.20 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                    [2m | [22m [1mRaw size[22m
+[32mchunk-BBQKO77P.js[39m  [2m | [22m[2madmin-component[22m          [2m | [22m [36m56.30 kB[39m[2m | [22m
+[32mchunk-KETN5GNK.js[39m  [2m | [22m[2mproduct-details-component[22m[2m | [22m [36m29.86 kB[39m[2m | [22m
+[32mchunk-KYLFWAQ4.js[39m  [2m | [22m[2mmanager-component[22m        [2m | [22m [36m29.59 kB[39m[2m | [22m
+[32mchunk-TVYYXZ3G.js[39m  [2m | [22m[2mmain-layout-component[22m    [2m | [22m [36m28.23 kB[39m[2m | [22m
+[32mchunk-2WWWIASY.js[39m  [2m | [22m[2mproduct-list-component[22m   [2m | [22m [36m23.28 kB[39m[2m | [22m
+[32mchunk-IMSKAVC7.js[39m  [2m | [22m[2mcheckout-component[22m       [2m | [22m [36m21.82 kB[39m[2m | [22m
+[32mchunk-Q52O453U.js[39m  [2m | [22m[2mregister-component[22m       [2m | [22m [36m20.59 kB[39m[2m | [22m
+[32mchunk-IWLDHSZ6.js[39m  [2m | [22m[2mhome-component[22m           [2m | [22m [36m20.47 kB[39m[2m | [22m
+[32mchunk-5UMQGBJZ.js[39m  [2m | [22m[2mcustomer-component[22m       [2m | [22m [36m17.81 kB[39m[2m | [22m
+[32mchunk-X3JOUPDK.js[39m  [2m | [22m[2morder-details-component[22m  [2m | [22m [36m16.13 kB[39m[2m | [22m
+[32mchunk-5GBVL2SE.js[39m  [2m | [22m[2mcart-component[22m           [2m | [22m [36m16.10 kB[39m[2m | [22m
+[32mchunk-S3GIFANU.js[39m  [2m | [22m[2msubscriptions-component[22m  [2m | [22m [36m15.11 kB[39m[2m | [22m
+[32mchunk-YWL3OMBS.js[39m  [2m | [22m[2mlogin-component[22m          [2m | [22m [36m14.22 kB[39m[2m | [22m
+[32mchunk-3U35DGME.js[39m  [2m | [22m[2mreset-password-component[22m [2m | [22m [36m10.96 kB[39m[2m | [22m
+[32mchunk-J2YBX4OU.js[39m  [2m | [22m[2mmy-orders-component[22m      [2m | [22m [36m10.10 kB[39m[2m | [22m
+[2m...and 7 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [5.403 seconds] - 2026-06-14T16:15:58.297Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4200[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.31:[1m4200[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.21.48.1:[1m4200[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-AEKIDE6F.js[39m  [2m | [22m[2madmin-component[22m[2m | [22m[36m56.30 kB[39m[2m | [22m
+
+Application bundle generation complete. [5.392 seconds] - 2026-06-14T16:29:19.452Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-KIX7HFHD.js[39m  [2m | [22m[2madmin-component[22m[2m | [22m[36m56.42 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.807 seconds] - 2026-06-14T16:29:22.003Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-K24ADUOY.js[39m  [2m | [22m[2madmin-component[22m[2m | [22m[36m56.61 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.635 seconds] - 2026-06-14T16:29:32.573Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m             [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mchunk-AXFRZWL2.js[39m  [2m | [22m[2mmanager-component[22m[2m | [22m[36m29.59 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.489 seconds] - 2026-06-14T16:29:43.922Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m             [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mchunk-KSTVW6I3.js[39m  [2m | [22m[2mmanager-component[22m[2m | [22m[36m29.71 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.477 seconds] - 2026-06-14T16:29:49.132Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m             [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m            [2m | [22m[1mRaw size[22m
+[32mchunk-GG25ZV65.js[39m  [2m | [22m[2mmanager-component[22m[2m | [22m[36m29.81 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.401 seconds] - 2026-06-14T16:29:58.609Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                    [2m | [22m [1mRaw size[22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m                   [2m | [22m[36m281.68 kB[39m[2m | [22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                     [2m | [22m  [36m9.45 kB[39m[2m | [22m
+[32mchunk-5C6Q6WOJ.js[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m5.34 kB[39m[2m | [22m
+[32mchunk-MYFHDBNX.js[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m2.87 kB[39m[2m | [22m
+[32mchunk-TZ5EUL7I.js[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m1.80 kB[39m[2m | [22m
+[32mchunk-V5F3TUBA.js[39m  [2m | [22m[2m-[22m                        [2m | [22m  [36m1.30 kB[39m[2m | [22m
+[32mchunk-IUTPULTQ.js[39m  [2m | [22m[2m-[22m                        [2m | [22m[36m521 bytes[39m[2m | [22m
+[32mchunk-PZ5AY32C.js[39m  [2m | [22m[2m-[22m                        [2m | [22m[36m234 bytes[39m[2m | [22m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m            [2m | [22m[1m303.20 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                    [2m | [22m [1mRaw size[22m
+[32mchunk-K24ADUOY.js[39m  [2m | [22m[2madmin-component[22m          [2m | [22m [36m56.61 kB[39m[2m | [22m
+[32mchunk-KETN5GNK.js[39m  [2m | [22m[2mproduct-details-component[22m[2m | [22m [36m29.86 kB[39m[2m | [22m
+[32mchunk-GG25ZV65.js[39m  [2m | [22m[2mmanager-component[22m        [2m | [22m [36m29.81 kB[39m[2m | [22m
+[32mchunk-TVYYXZ3G.js[39m  [2m | [22m[2mmain-layout-component[22m    [2m | [22m [36m28.23 kB[39m[2m | [22m
+[32mchunk-2WWWIASY.js[39m  [2m | [22m[2mproduct-list-component[22m   [2m | [22m [36m23.28 kB[39m[2m | [22m
+[32mchunk-IMSKAVC7.js[39m  [2m | [22m[2mcheckout-component[22m       [2m | [22m [36m21.82 kB[39m[2m | [22m
+[32mchunk-Q52O453U.js[39m  [2m | [22m[2mregister-component[22m       [2m | [22m [36m20.59 kB[39m[2m | [22m
+[32mchunk-IWLDHSZ6.js[39m  [2m | [22m[2mhome-component[22m           [2m | [22m [36m20.47 kB[39m[2m | [22m
+[32mchunk-5UMQGBJZ.js[39m  [2m | [22m[2mcustomer-component[22m       [2m | [22m [36m17.81 kB[39m[2m | [22m
+[32mchunk-X3JOUPDK.js[39m  [2m | [22m[2morder-details-component[22m  [2m | [22m [36m16.13 kB[39m[2m | [22m
+[32mchunk-5GBVL2SE.js[39m  [2m | [22m[2mcart-component[22m           [2m | [22m [36m16.10 kB[39m[2m | [22m
+[32mchunk-S3GIFANU.js[39m  [2m | [22m[2msubscriptions-component[22m  [2m | [22m [36m15.11 kB[39m[2m | [22m
+[32mchunk-YWL3OMBS.js[39m  [2m | [22m[2mlogin-component[22m          [2m | [22m [36m14.22 kB[39m[2m | [22m
+[32mchunk-3U35DGME.js[39m  [2m | [22m[2mreset-password-component[22m [2m | [22m [36m10.96 kB[39m[2m | [22m
+[32mchunk-J2YBX4OU.js[39m  [2m | [22m[2mmy-orders-component[22m      [2m | [22m [36m10.10 kB[39m[2m | [22m
+[2m...and 7 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [0.925 seconds] - 2026-06-14T16:32:07.557Z
+
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m           [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m          [2m | [22m[1mRaw size[22m
+[32mchunk-75YBVDHV.js[39m  [2m | [22m[2madmin-component[22m[2m | [22m[36m56.95 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.795 seconds] - 2026-06-14T16:32:19.065Z
+
+Component update sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                     [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mchunk-ES5KKYPI.js[39m  [2m | [22m[2mproduct-details-component[22m[2m | [22m[36m29.86 kB[39m[2m | [22m
+
+Application bundle generation complete. [2.509 seconds] - 2026-06-14T16:51:15.301Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                     [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mchunk-UB42DZXM.js[39m  [2m | [22m[2mproduct-details-component[22m[2m | [22m[36m29.98 kB[39m[2m | [22m
+
+Application bundle generation complete. [1.201 seconds] - 2026-06-14T16:51:18.301Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                     [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mchunk-NKXT5BM4.js[39m  [2m | [22m[2mproduct-details-component[22m[2m | [22m[36m30.08 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.367 seconds] - 2026-06-14T16:51:24.013Z
+
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                     [2m | [22m [36m9.45 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                    [2m | [22m[1mRaw size[22m
+[32mchunk-CUDSHI6C.js[39m  [2m | [22m[2mproduct-details-component[22m[2m | [22m[36m30.26 kB[39m[2m | [22m
+
+Application bundle generation complete. [0.681 seconds] - 2026-06-14T16:51:31.219Z
+
+Page reload sent to client(s).

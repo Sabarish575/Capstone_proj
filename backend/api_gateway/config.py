@@ -1,0 +1,7 @@
+AUTH_SERVICE = "http://localhost:5001"
+PRODUCT_SERVICE = "http://localhost:5002"
+CART_SERVICE = "http://localhost:5003"
+ORDER_SERVICE = "http://localhost:5004"
+REVIEW_SERVICE = "http://localhost:5005"
+SUBSCRIPTION_SERVICE = "http://localhost:5006"
+USER_SERVICE = "http://localhost:5007"
